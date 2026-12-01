@@ -1,2 +1,2 @@
-# dh-registry-test-store
-Temporary metadata-only Home Assistant app catalog for GHCR access testing
+# DH Registry Test Store
+Temporary metadata-only catalog for the DigitalHouses private GHCR proof of concept. No production apps. Installation requires independent authorization to the private container package. No credentials belong in this repository.

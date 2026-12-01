@@ -1,0 +1,11 @@
+name: DH Registry Test
+version: "0.0.1"
+slug: dh_registry_test
+description: Minimal private GHCR installation test; no automation or data collection.
+arch:
+  - amd64
+image: ghcr.io/digitalhouses/dh-registry-test
+startup: application
+boot: manual
+init: false
+stage: experimental
